@@ -86,7 +86,7 @@
 		        <configuration>
 		            <schemaVersion>v2</schemaVersion>
 		            <resourceGroup>my-rg</resourceGroup>
-		            <appName>azsprdemopr</appName>
+		            <appName>azwebapp1</appName>
 		            <pricingTier>B1</pricingTier>
 		            <region>South India</region>
 		            <runtime>
